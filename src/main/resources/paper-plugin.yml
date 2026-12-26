@@ -1,0 +1,13 @@
+name: FPVvanilla
+version: '${version}'
+main: com.fpv.FPVPlugin
+api-version: '26.3'
+authors: [FPVvanilla]
+description: First-Person View animation framework with Vanilla 26.3 Core Shaders.
+permissions:
+  fpv.use:
+    description: Allows using the FPV system
+    default: true
+  fpv.admin:
+    description: Allows reloading FPV configurations
+    default: op

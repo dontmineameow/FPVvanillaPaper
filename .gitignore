@@ -1,0 +1,124 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Java
+*.class
+*.log
+*.ctxt
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Minecraft Plugin specific
+plugins/
+# 資源包生成目錄 - 根據配置而定
+generated_pack/
+models/*.fpvmc  # 模型文件 - 可選擇是否提交
+
+# 測試相關
+test-results/
+test-output/
+
+# 日誌文件
+*.log
+logs/
+
+# 系統文件
+*.sys
+*.dll
+*.so
+
+# 臨時文件
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# 用戶特定文件
+.settings/
+.userprefs
+
+# 環境文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 快取目錄
+.cache/
+
+# 上傳文件
+uploads/
+
+# 壓縮文件
+*.gz
+*.bz2
+*.7z
+
+# 圖像編輯文件
+*.psd
+*.ai
+*.tif
+
+# 文件鎖定
+*.lock
+
+# 數據庫文件
+*.db
+*.sqlite
+
+# 配置備份
+config.yml.bak
+
+# 生成的報告
+reports/
+coverage/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Blockbench
+*.bbmodel  # 原始模型文件 - 可選擇是否提交

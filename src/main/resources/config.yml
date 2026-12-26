@@ -1,0 +1,7 @@
+# FPVvanilla Configuration
+resourcepack:
+  # Directory where FPVvanilla generates its compiled 26.3 resource pack
+  output-dir: "plugins/FPVvanilla/generated_pack"
+  # Optional merge folder (e.g. ResourcePackManager mixer folder).
+  # When non-empty, FPVvanilla automatically copies the generated pack here on startup & /fpv reload.
+  merge-dir: ""

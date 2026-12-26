@@ -1,0 +1,38 @@
+# FPVvanilla Configuration
+# Model compilation and resource pack settings
+
+# Model compilation settings
+compilation:
+  # Maximum texture size for vertex data (power of two)
+  max_texture_size: 4096
+  # Maximum faces per model
+  max_faces_per_model: 1024
+  # Output directory for generated resource pack
+  output_directory: "generated_pack"
+  
+# Animation settings  
+animation:
+  # Maximum custom animations (0-96)
+  max_custom_animations: 96
+  # Maximum animation length in seconds
+  max_animation_length: 1.2
+  # Default animation FPS for baking
+  default_bake_fps: 120
+  
+# Resource pack settings
+resource_pack:
+  # Resource pack format (97 for 26.3)
+  pack_format: 97
+  # Minimum compatible format
+  min_format: 65
+  # Maximum compatible format  
+  max_format: 99
+  
+# Debug settings
+debug:
+  # Enable debug logging
+  logging: false
+  # Log animation transitions
+  log_animations: false
+  # Log model compilation details
+  log_compilation: false
